@@ -1,0 +1,6 @@
+{
+  "name": "Netronomic Image Resizer Tool",
+  "description": "Professional standalone Image Resizer web tool for Netronomic Tool Store with client-side canvas resizing, presets, format conversion, and ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
