@@ -3,12 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
-    <meta name="description" content="An application built with Google AI Studio." />
-    <meta property="og:title" content="My Google AI Studio App" />
-    <meta property="og:description" content="An application built with Google AI Studio." />
+    <title>Netronomic Image Resizer Tool</title>
+    <meta name="description" content="Professional standalone Image Resizer web tool for Netronomic Tool Store with client-side canvas resizing, presets, format conversion, and ZIP export." />
+    <meta property="og:title" content="Netronomic Image Resizer Tool" />
+    <meta property="og:description" content="Professional standalone Image Resizer web tool for Netronomic Tool Store with client-side canvas resizing, presets, format conversion, and ZIP export." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      // Safe guard against external browser extensions attempting illegal property definitions on window.fetch
+      window.addEventListener('error', function(event) {
+        if (event && event.message && event.message.includes('Cannot set property fetch')) {
+          event.stopImmediatePropagation();
+        }
+      });
+    </script>
   </head>
   <body>
     <div id="root"></div>
